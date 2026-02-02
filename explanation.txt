@@ -1,0 +1,1 @@
+Stream file line-by-line, grouping edges by (claim_id, status_code). For each group, build a routing map (source → destination). Starting from each node, follow the chain tracking visited nodes. If we return to start, that's a cycle - count the hops. Track the longest cycle found across all groups. O(n) file read, O(e) per group for cycle detection where e = edges.
